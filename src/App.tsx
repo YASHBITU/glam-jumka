@@ -150,7 +150,7 @@ function HomeView({ onBuyNow }: { key?: string, onBuyNow: (p: Product) => void }
             animate={{ scale: 1.05 }}
             transition={{ duration: 20, ease: "linear", repeat: Infinity, repeatType: "reverse" }}
             src="https://images.unsplash.com/photo-1599643478514-4a4e09b52342?auto=format&fit=crop&q=80&w=2000" 
-            alt="Luxury Jewelry" 
+            alt="" 
             className="w-full h-full object-cover opacity-40"
             referrerPolicy="no-referrer"
           />
@@ -195,14 +195,14 @@ function HomeView({ onBuyNow }: { key?: string, onBuyNow: (p: Product) => void }
       {/* Product Grid */}
       <section id="collection" className="max-w-7xl mx-auto px-2 sm:px-6 lg:px-8 py-6 md:py-16">
         <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4 md:gap-8 lg:gap-12">
-          {PRODUCTS.map((product, index) => (
+          {PRODUCTS.map((product) => (
             <motion.div
               key={product.id}
-              initial={{ opacity: 0, y: 20 }}
+              initial={{ opacity: 0, y: 15 }}
               whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true, margin: "-50px" }}
-              transition={{ duration: 0.6, delay: index * 0.05, ease: "easeOut" }}
-              className="group flex flex-col bg-[#050505] border-gradient-gold transition-all duration-700 rounded-sm overflow-hidden hover:-translate-y-1 hover:shadow-[0_10px_20px_rgba(0,0,0,0.8)]"
+              viewport={{ once: true, margin: "-30px" }}
+              transition={{ duration: 0.4, ease: "easeOut" }}
+              className="group flex flex-col bg-[#050505] border-gradient-gold transition-[box-shadow] duration-500 rounded-sm overflow-hidden hover:shadow-[0_10px_20px_rgba(0,0,0,0.8)]"
             >
               <div className="relative aspect-square md:aspect-[3/4] overflow-hidden bg-black">
                 <img 
